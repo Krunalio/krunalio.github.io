@@ -19,6 +19,7 @@ nav svg{width:18px;height:18px;fill:currentColor}
 h1{font-size:30px;line-height:32px;font-weight:400;text-align:center;margin:0 0 24px}
 .intro p{margin:0 0 22px}
 .intro .links{text-align:center;font-size:14px;line-height:20px;margin:0}
+.intro .email{font-size:15px;line-height:21px}
 section{padding:26px 0 8px;letter-spacing:normal}
 h2{font-size:30px;line-height:32px;font-weight:400;letter-spacing:.25px;margin:0 0 26px;text-decoration:underline dashed var(--dash)}
 .item{display:grid;grid-template-columns:236px 1fr;margin-bottom:16px}
