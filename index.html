@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krunal Joshi</title>
+<meta name="description" content="Krunal Joshi is a Gen AI software engineer in Mumbai, building agentic AI systems, MCP servers and full-stack web apps.">
+<meta property="og:title" content="Krunal Joshi">
+<meta property="og:image" content="https://krunalio.github.io/assets/krunal.jpg">
+<link rel="canonical" href="https://krunalio.github.io/">
+<link rel="icon" href="/assets/krunal.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="name" href="#home">Krunal Joshi</a>
+  <nav aria-label="Main"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v9h5v-6h4v6h5v-9h3z"/></svg>Home</a><a href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7V3h8v4h6v13H2V7zm2 0h4V5h-4z"/></svg>Experience</a><a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z"/></svg>Projects</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="intro" id="home">
+    <img src="/assets/krunal.jpg" width="180" height="256" alt="Portrait of Krunal Joshi">
+    <div>
+      <h1>Krunal Joshi</h1>
+      <p>I am a Gen AI software engineer in Mumbai, India, currently working at <b>SOZO Design Ltd</b>. I focus on <b>agentic AI systems</b>, <b>MCP servers</b> and <b>full-stack web apps</b>.</p>
+      <p class="links"><a href="https://github.com/Krunalio">GitHub</a> / <a href="https://www.linkedin.com/in/joshiikrunal/">LinkedIn</a></p>
+    </div>
+  </div>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="item job">
+      <div><img class="logo" src="/assets/sozo.svg" width="118" height="32" alt="SOZO Design logo"></div>
+      <div>
+        <h3>SOZO Design Ltd</h3>
+        <p class="date">2026.5 - current</p>
+        <p>I work as a <b>Full Stack AI Engineer</b>, helping brands solve their problems by <b>integrating AI</b> into the way they work.</p>
+      </div>
+    </div>
+    <div class="item job">
+      <div><img class="logo" src="/assets/dept.svg" width="709" height="990" alt="DEPT® logo"></div>
+      <div>
+        <h3>DEPT®</h3>
+        <p class="date">2022.3 - 2026.5</p>
+        <p>I worked as a <b>Software Engineer</b> on AI and web apps for client brands.</p>
+        <p>I built a product recommendation chatbot for tyre brands using <b>retrieval-augmented generation (RAG)</b>, and a RAG app for asking plain-language questions about document sets. I also ran language models on-device.</p>
+      </div>
+    </div>
+    <div class="item job">
+      <div><img class="logo" src="/assets/ycmou.png" width="268" height="320" alt="Y. C. Maharashtra Open University logo"></div>
+      <div>
+        <h3>Y. C. Maharashtra Open University</h3>
+        <p class="date">2019 - 2021</p>
+        <p>Bachelor of Computer Applications (BCA).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="item">
+      <div><img src="/assets/compress.png" width="1200" height="600" alt="Privacy First Compress preview"></div>
+      <div>
+        <h3><a href="https://github.com/Krunalio/Privacy-first-image-compress">Privacy First Compress</a></h3>
+        <p>Compresses photos inside your browser, so they are never uploaded. It handles batches, keeps photo details such as date and location, and never makes a file bigger.</p>
+        <p class="meta">2025, JavaScript</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer><div class="wrap">© 2026 Krunal Joshi</div></footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+const parts=links.map(a=>document.querySelector(a.hash));
+function mark(){
+  let i=0;
+  parts.forEach((p,n)=>{if(p.getBoundingClientRect().top<160)i=n});
+  if(scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=parts.length-1;
+  links.forEach((a,n)=>n===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+</script>
+</body>
+</html>
