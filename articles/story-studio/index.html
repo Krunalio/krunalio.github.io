@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I unknowingly built a video editor run by agents - Krunal Joshi</title>
+<meta name="description" content="How Story Studio, my tool for making Hinglish reels, turned into a video editor where twelve helpers and Claude share one timeline.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I unknowingly built a video editor run by agents">
+<meta property="og:image" content="https://krunalio.github.io/assets/story-studio.jpg">
+<link rel="canonical" href="https://krunalio.github.io/articles/story-studio/">
+<link rel="icon" href="../../assets/krunal.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="name" href="/">Krunal Joshi</a>
+  <nav aria-label="Main"><a href="/#articles">All articles</a></nav>
+</div></header>
+<main class="wrap">
+<article>
+  <h1>I unknowingly built a video editor run by agents</h1>
+  <p class="date">31 December 2026</p>
+
+  <p>I wanted a faster way to make Hinglish story reels. I ended up with Story Studio, a Windows video editor (I will publish both Mac and Windows versions soon) where a crew of helpers and Claude can work on the same timeline. I never sat down to design a multi-agent system.</p>
+
+  <figure>
+    <video src="../../assets/story-studio.mp4" poster="../../assets/story-studio.jpg" width="1440" height="810" autoplay loop muted playsinline controls aria-label="Screen recording of Story Studio's Crew view. Labelled cursors for Pictures, Type, Colour, Motion, Camera, Sound and other agents move around the editor and build a reel about Steve Jobs."></video>
+    <figcaption>The crew styling a reel about Steve Jobs. Each cursor is one agent.</figcaption>
+  </figure>
+
+  <h2>It started as a reel maker</h2>
+  <p>The first version did one job. I paste a script, add the voice recording and some pictures, and it builds the scenes. It finds when each word is spoken, so the text appears in time with the voice. It cuts the background out of pictures, writes Hindi speech as Hinglish text, adds the sound, and exports the video for Reels and YouTube.</p>
+  <p>The speech and cutout models run on my own PC.</p>
+
+  <h2>Then I gave Claude hands</h2>
+  <p>Next came a connector, an MCP server that lets Claude use the app. Claude can create a story, look at every scene, fix a spelling, move a picture and export the video. I can watch it work on screen, and pause it.</p>
+  <p>Once Claude could edit one scene, several agents could each take a different job. That is when it stopped being just a reel maker.</p>
+
+  <h2>The crew</h2>
+  <p>Good editing turned out to be many small decisions, so I gave each one an owner. There are twelve: Scenes, Pictures, Type, Colour, Layout, Motion, Camera, Effects, Cuts, Rhythm, Sound and Review.</p>
+  <p>They work at the same time, but they wait for each other where it matters. Layout waits for the pictures and the text. Sound waits for the motion. Review goes last and checks every scene.</p>
+  <p>In the recording above, the crew restyles a 27-scene reel. It makes <b>135 changes in about 20 seconds</b>, and one Undo takes them all back. Review also flags two scenes that have no picture.</p>
+
+  <h2>Most of the crew is not AI</h2>
+  <p>The twelve built-in helpers follow fixed rules. If a word is about money, Colour makes it green. If a scene has no picture, Review says so. They are quick, cost nothing to run and work offline.</p>
+  <p>This is the basic version. Soon I will try to give every crew member its own AI.</p>
+  <p>Claude is for the parts that need judgement, such as the script, or whether a picture fits the story. Its agents use the same twelve roles and write to the same log, so I can see who changed what.</p>
+
+  <h2>What I learned</h2>
+  <ul>
+    <li><b>Split the work by decision.</b> "Edit this video" is vague. "Pick the key word in this scene" is a job.</li>
+    <li><b>Give every field one owner.</b> Two agents changing the same thing will undo each other.</li>
+    <li><b>Use rules where rules are enough.</b> Save the AI for judgement.</li>
+    <li><b>Keep a log and an undo.</b> I trust agents more when I can see what they did and take it back.</li>
+  </ul>
+  <p>Story Studio is a personal tool for now, and I still check every fact, spelling and picture before I post.</p>
+</article>
+</main>
+<footer><div class="wrap">© 2026 Krunal Joshi</div></footer>
+<script>if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll("video").forEach(v=>{v.autoplay=false;v.pause()})</script>
+</body>
+</html>

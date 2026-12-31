@@ -31,6 +31,13 @@ h3{font-size:17px;line-height:27.2px;font-weight:400;margin:0 0 4px}
 .job p{font-size:16px;line-height:22.4px;color:#555;margin-bottom:8px}.job .date{font-size:14px;line-height:19.6px;margin-bottom:4px}
 .job .logo{width:auto;height:auto;max-width:180px;max-height:110px;margin:0 auto}
 .job .logo[src$="sozo.svg"]{width:180px}
+article{max-width:720px;margin:0 auto;padding:36px 0 8px;letter-spacing:normal}
+article h1{text-align:left;line-height:38px;margin-bottom:8px}
+article h2{font-size:22px;line-height:28px;margin:34px 0 12px}
+article p,article li{color:#333;line-height:1.65}article p{margin:0 0 16px}article li{margin-bottom:8px}
+article ul{margin:0 0 16px;padding-left:22px}
+article .date,figcaption{color:#767676;font-size:14px}
+figure{margin:24px 0}figure video{display:block;width:100%;height:auto;border-radius:6px}figcaption{margin-top:8px}
 footer{margin-top:40px;padding:20px 0;text-align:center;color:var(--soft);font-size:14px}
 @media(max-width:680px){
  .bar .wrap{padding:0 12px 0 16px}
@@ -38,7 +45,9 @@ footer{margin-top:40px;padding:20px 0;text-align:center;color:var(--soft);font-s
  nav{margin-left:auto;gap:4px}nav a{padding:0 10px;font-size:12px;letter-spacing:.04em}nav svg{display:none}
  .intro{grid-template-columns:1fr;gap:24px;padding:28px 16px}.intro img{margin:0 auto}
  .name{font-size:15px;letter-spacing:0;padding-right:8px}nav{gap:0}nav a{padding:0 7px;font-size:11px;letter-spacing:0}
+ nav a[href="#home"]{display:none}
  .job .logo{margin:0;max-height:72px}.job .logo[src$="sozo.svg"]{width:120px}
  .item{grid-template-columns:1fr}.item>div:first-child{padding:0 0 8px}.item>div:last-child{border:0;padding:0}
 }
+@media(max-width:375px){.name{font-size:13px}nav a{padding:0 5px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}nav a{transition:none}}
