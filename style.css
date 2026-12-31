@@ -38,6 +38,8 @@ article p,article li{color:#333;line-height:1.65}article p{margin:0 0 16px}artic
 article ul{margin:0 0 16px;padding-left:22px}
 article .date,figcaption{color:#767676;font-size:14px}
 figure{margin:24px 0}figure video{display:block;width:100%;height:auto;border-radius:6px}figcaption{margin-top:8px}
+.comments{max-width:720px;margin:24px auto 0;border-top:1px solid var(--line)}
+.comments h2{font-size:22px;line-height:28px;margin:0 0 12px}.comments p{margin:0 0 16px;color:#767676;font-size:14px}
 footer{margin-top:40px;padding:20px 0;text-align:center;color:var(--soft);font-size:14px}
 @media(max-width:680px){
  .bar .wrap{padding:0 12px 0 16px}
